@@ -1,0 +1,54 @@
+[
+  {
+    "bug_id": "BUG-001",
+    "title": "Discrepansi Copywriting Notifikasi Sukses Simpan Transaksi Kasir",
+    "module": "M04",
+    "feature": "F05 (STORE_TRANSAKSI)",
+    "page": "/transaksi/create",
+    "role": "KASIR",
+    "environment": "local",
+    "severity": "Minor",
+    "priority": "Low",
+    "type": "Documentation Discrepancy",
+    "description": "Dokumentasi spesifikasi menyatakan pesan sukses transaksi adalah 'Transaksi berhasil disimpan', sedangkan sistem menampilkan 'Transaksi TRX-xxxx berhasil dicatat.'",
+    "preconditions": "Kasir telah login dan berada pada halaman catat transaksi.",
+    "steps_to_reproduce": [
+      "1. Login sebagai kasir_lutfi.",
+      "2. Buka URL /transaksi/create.",
+      "3. Klik salah satu menu kopi yang tersedia untuk menambahkan ke pesanan.",
+      "4. Masukkan nama pelanggan dan klik 'Simpan Transaksi'.",
+      "5. Periksa flash message yang tampil di halaman riwayat transaksi."
+    ],
+    "expected": "Pesan konfirmasi 'Transaksi berhasil disimpan.'",
+    "actual": "Pesan konfirmasi '✅ Transaksi TRX-20261122-xxx berhasil dicatat.'",
+    "evidence": "archive/2026-11-22T07-51-44/TC012_KASIR_STORE_TRANSAKSI_STEP02_FAIL.png",
+    "technical_observation": "Controller TransaksiController@store mengembalikan flash session dengan teks 'Transaksi ' . $trx->nomor_transaksi . ' berhasil dicatat.' Perilaku ini fungsional normal dan lebih informatif daripada spesifikasi awal.",
+    "recommendation": "Perbarui dokumen spesifikasi QA agar mencakup format nomor transaksi yang dinamis.",
+    "status": "Verified"
+  },
+  {
+    "bug_id": "BUG-002",
+    "title": "Ketidaksesuaian Label Metrik Finansial pada Dashboard Laporan Pemilik",
+    "module": "M05",
+    "feature": "F06 (VIEW_LAPORAN)",
+    "page": "/laporan",
+    "role": "PEMILIK",
+    "environment": "local",
+    "severity": "Minor",
+    "priority": "Low",
+    "type": "Documentation Discrepancy",
+    "description": "Spesifikasi kebutuhan menyebutkan label metrik sebagai 'Total Pendapatan' dan 'Total Keuntungan', sedangkan antarmuka UI menampilkan 'Total Omset' dan 'Total Laba Kotor'.",
+    "preconditions": "Pengguna login sebagai role Pemilik (owner_kedai).",
+    "steps_to_reproduce": [
+      "1. Login sebagai owner_kedai.",
+      "2. Navigasikan ke halaman /laporan.",
+      "3. Amati kartu ringkasan finansial di bagian atas tabel rekapitulasi."
+    ],
+    "expected": "Kartu statistik menggunakan terminologi 'Total Pendapatan' dan 'Total Keuntungan'.",
+    "actual": "Kartu statistik menggunakan terminologi akuntansi 'Total Omset', 'Biaya Bahan (HPP)', dan 'Total Laba Kotor'.",
+    "evidence": "archive/2026-11-22T07-51-44/TC014_PEMILIK_VIEW_LAPORAN_STEP02_FAIL.png",
+    "technical_observation": "View laporans/index.blade.php menggunakan istilah yang lebih lazim dalam bisnis F&B (Omset dan HPP). Nilai data tetap akurat dan terhitung otomatis dari relasi tabel basis data.",
+    "recommendation": "Harmonisasikan kamus data (Data Dictionary) pada dokumentasi QA dengan istilah bisnis yang digunakan di antarmuka.",
+    "status": "Verified"
+  }
+]

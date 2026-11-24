@@ -1,0 +1,1972 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\playwright.config.js",
+    "rootDir": "D:/Programmer/Pemrograman Web Lanjut (test)/Pertemuan sesi 13/SKILL-VIBE-CODE-main/QA/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\lib\\global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Programmer/Pemrograman Web Lanjut (test)/Pertemuan sesi 13/SKILL-VIBE-CODE-main/QA/results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop-chromium",
+        "name": "desktop-chromium",
+        "testDir": "D:/Programmer/Pemrograman Web Lanjut (test)/Pertemuan sesi 13/SKILL-VIBE-CODE-main/QA/tests",
+        "testIgnore": [
+          "**/latihan/**"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop-chromium",
+        "testDir": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\tests",
+        "snapshotDir": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\tests",
+        "testIgnore": [
+          "**/latihan/**"
+        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8000",
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "locale": "id-ID",
+          "timezoneId": "Asia/Jakarta",
+          "trace": "retain-on-failure",
+          "screenshot": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop-chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/test-results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "results/html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "00-environment.spec.js",
+      "file": "00-environment.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC000 Validasi environment: aplikasi dapat diakses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "module",
+                  "description": "ENV"
+                },
+                {
+                  "type": "feature",
+                  "description": "ENV-01"
+                },
+                {
+                  "type": "featureName",
+                  "description": "ENVIRONMENT"
+                },
+                {
+                  "type": "requirement",
+                  "description": "-"
+                },
+                {
+                  "type": "role",
+                  "description": "PUBLIC"
+                },
+                {
+                  "type": "type",
+                  "description": "Environment"
+                },
+                {
+                  "type": "priority",
+                  "description": "Critical"
+                },
+                {
+                  "type": "objective",
+                  "description": "Memastikan URL target dapat dibuka sebelum pengujian dimulai"
+                },
+                {
+                  "type": "expected",
+                  "description": "Halaman awal terbuka dengan HTTP status < 400 dan memiliki judul halaman"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop-chromium",
+              "projectName": "desktop-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3403,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T07:51:45.658Z",
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "ENV"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "ENV-01"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "ENVIRONMENT"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "-"
+                    },
+                    {
+                      "type": "role",
+                      "description": "PUBLIC"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Environment"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Critical"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memastikan URL target dapat dibuka sebelum pengujian dimulai"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Halaman awal terbuka dengan HTTP status < 400 dan memiliki judul halaman"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "TC000_PUBLIC_ENVIRONMENT_STEP01_PASS.png",
+                      "contentType": "image/png",
+                      "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\00-environment-TC000-Valid-15599-ment-aplikasi-dapat-diakses-desktop-chromium\\attachments\\TC000-PUBLIC-ENVIRONMENT-STEP01-PASS-png-c46bfaef9a2773f54148efbc9574aa8d9640ca78.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fd92a60d53e68632c2ee-62ce2e71b6e41e356279",
+          "file": "00-environment.spec.js",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "01-auth.spec.js",
+      "file": "01-auth.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M01 Autentikasi & Manajemen Sesi",
+          "file": "01-auth.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC001 Login admin dengan kredensial valid",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M01"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F01"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "LOGIN_ADMIN"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-AUTH-01"
+                    },
+                    {
+                      "type": "role",
+                      "description": "ADMIN"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Positive"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Critical"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi admin_kopi berhasil login dan diarahkan ke dashboard admin"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Diarahkan ke URL /admin/dashboard dengan status terautentikasi"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4632,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:51:49.247Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M01"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F01"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "LOGIN_ADMIN"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-AUTH-01"
+                        },
+                        {
+                          "type": "role",
+                          "description": "ADMIN"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Positive"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Critical"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi admin_kopi berhasil login dan diarahkan ke dashboard admin"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Diarahkan ke URL /admin/dashboard dengan status terautentikasi"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC001_ADMIN_LOGIN_ADMIN_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-9e05e-min-dengan-kredensial-valid-desktop-chromium\\attachments\\TC001-ADMIN-LOGIN-ADMIN-STEP01-PASS-png-d157f693b154dd893a7236b6043d7f290767f6ef.png"
+                        },
+                        {
+                          "name": "TC001_ADMIN_LOGIN_ADMIN_STEP02_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-9e05e-min-dengan-kredensial-valid-desktop-chromium\\attachments\\TC001-ADMIN-LOGIN-ADMIN-STEP02-PASS-png-31ae18444f6e143aae884555f78b4894e2676e70.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfce37c7b15ae2ffafd1-a43583d8c08ea75b4590",
+              "file": "01-auth.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC002 Login kasir dengan kredensial valid",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M01"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F01"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "LOGIN_KASIR"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-AUTH-02"
+                    },
+                    {
+                      "type": "role",
+                      "description": "KASIR"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Positive"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Critical"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi kasir_lutfi berhasil login dan diarahkan ke dashboard kasir"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Diarahkan ke URL /kasir/dashboard"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3529,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:51:53.893Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M01"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F01"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "LOGIN_KASIR"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-AUTH-02"
+                        },
+                        {
+                          "type": "role",
+                          "description": "KASIR"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Positive"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Critical"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi kasir_lutfi berhasil login dan diarahkan ke dashboard kasir"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Diarahkan ke URL /kasir/dashboard"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC002_KASIR_LOGIN_KASIR_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-925ae-sir-dengan-kredensial-valid-desktop-chromium\\attachments\\TC002-KASIR-LOGIN-KASIR-STEP01-PASS-png-cb0d08e386f582040e3d0f681fb4ba0a5f188248.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfce37c7b15ae2ffafd1-d79e3430d0103aa7340e",
+              "file": "01-auth.spec.js",
+              "line": 22,
+              "column": 3
+            },
+            {
+              "title": "TC003 Login pemilik dengan kredensial valid",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M01"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F01"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "LOGIN_PEMILIK"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-AUTH-03"
+                    },
+                    {
+                      "type": "role",
+                      "description": "PEMILIK"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Positive"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Critical"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi owner_kedai berhasil login dan diarahkan ke dashboard pemilik"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Diarahkan ke URL /pemilik/dashboard"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4561,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:51:57.441Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M01"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F01"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "LOGIN_PEMILIK"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-AUTH-03"
+                        },
+                        {
+                          "type": "role",
+                          "description": "PEMILIK"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Positive"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Critical"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi owner_kedai berhasil login dan diarahkan ke dashboard pemilik"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Diarahkan ke URL /pemilik/dashboard"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC003_PEMILIK_LOGIN_PEMILIK_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-0b47c-lik-dengan-kredensial-valid-desktop-chromium\\attachments\\TC003-PEMILIK-LOGIN-PEMILIK-STEP01-PASS-png-3d9373b95e2d4135c46f8379a1889dc59f4dfa38.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfce37c7b15ae2ffafd1-111821142e51e15bc7ad",
+              "file": "01-auth.spec.js",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "TC004 Login dengan kredensial salah ditolak",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M01"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F01"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "LOGIN_INVALID"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-AUTH-04"
+                    },
+                    {
+                      "type": "role",
+                      "description": "PUBLIC"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Negative"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "High"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi upaya login dengan password salah ditolak dan memunculkan pesan error"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Tetap berada di halaman /login dan muncul pesan peringatan kredensial tidak sesuai"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3893,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:02.024Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M01"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F01"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "LOGIN_INVALID"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-AUTH-04"
+                        },
+                        {
+                          "type": "role",
+                          "description": "PUBLIC"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Negative"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "High"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi upaya login dengan password salah ditolak dan memunculkan pesan error"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Tetap berada di halaman /login dan muncul pesan peringatan kredensial tidak sesuai"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC004_PUBLIC_LOGIN_INVALID_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-a306f-an-kredensial-salah-ditolak-desktop-chromium\\attachments\\TC004-PUBLIC-LOGIN-INVALID-STEP01-PASS-png-acc946d4b06a0ddc39dec1330ca59a3f228b76ad.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfce37c7b15ae2ffafd1-c60bcc21543b83b6df55",
+              "file": "01-auth.spec.js",
+              "line": 50,
+              "column": 3
+            },
+            {
+              "title": "TC005 Login dengan field kosong dicegah oleh form validasi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M01"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F01"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "LOGIN_EMPTY"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-AUTH-05"
+                    },
+                    {
+                      "type": "role",
+                      "description": "PUBLIC"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Negative/Boundary"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Medium"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi form login tidak dapat disubmit saat field nama pengguna atau sandi kosong"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Form dicegah untuk submit (HTML5 validation attribute required)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1765,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:05.949Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M01"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F01"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "LOGIN_EMPTY"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-AUTH-05"
+                        },
+                        {
+                          "type": "role",
+                          "description": "PUBLIC"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Negative/Boundary"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Medium"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi form login tidak dapat disubmit saat field nama pengguna atau sandi kosong"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Form dicegah untuk submit (HTML5 validation attribute required)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC005_PUBLIC_LOGIN_EMPTY_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-71989--dicegah-oleh-form-validasi-desktop-chromium\\attachments\\TC005-PUBLIC-LOGIN-EMPTY-STEP01-PASS-png-8b6e0b95f514f3b742e979364f46fe925b07b3b6.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfce37c7b15ae2ffafd1-df00e314ecddcadb6e8a",
+              "file": "01-auth.spec.js",
+              "line": 65,
+              "column": 3
+            },
+            {
+              "title": "TC006 Logout dari sistem mengembalikan pengguna ke login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M01"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F02"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "LOGOUT"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-AUTH-06"
+                    },
+                    {
+                      "type": "role",
+                      "description": "ADMIN"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Positive"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "High"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi pengguna dapat keluar dari sistem dan sesi dibersihkan"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Dialihkan kembali ke halaman /login dengan notifikasi sukses keluar"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5433,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:07.737Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M01"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F02"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "LOGOUT"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-AUTH-06"
+                        },
+                        {
+                          "type": "role",
+                          "description": "ADMIN"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Positive"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "High"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi pengguna dapat keluar dari sistem dan sesi dibersihkan"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Dialihkan kembali ke halaman /login dengan notifikasi sukses keluar"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC006_ADMIN_LOGOUT_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-97928-embalikan-pengguna-ke-login-desktop-chromium\\attachments\\TC006-ADMIN-LOGOUT-STEP01-PASS-png-6d7bd895d324381b9435ea074846e1c4f979339b.png"
+                        },
+                        {
+                          "name": "TC006_ADMIN_LOGOUT_STEP02_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\01-auth-M01-Autentikasi-Ma-97928-embalikan-pengguna-ke-login-desktop-chromium\\attachments\\TC006-ADMIN-LOGOUT-STEP02-PASS-png-2a5749b78afa363a8a540051f4209317a4971d28.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfce37c7b15ae2ffafd1-b09493d15d7f76bed511",
+              "file": "01-auth.spec.js",
+              "line": 81,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-access-control.spec.js",
+      "file": "02-access-control.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M02 Matriks Otorisasi & Hak Akses (Access Control)",
+          "file": "02-access-control.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC007 Pengunjung tanpa sesi dialihkan saat membuka halaman internal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M02"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F03"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "GUEST_PROTECTION"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-SEC-01"
+                    },
+                    {
+                      "type": "role",
+                      "description": "PUBLIC"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Access Control"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Critical"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memastikan pengguna yang belum login tidak dapat mengakses /admin/dashboard"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Dialihkan secara otomatis ke halaman /login"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2454,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:13.194Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M02"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F03"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "GUEST_PROTECTION"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-SEC-01"
+                        },
+                        {
+                          "type": "role",
+                          "description": "PUBLIC"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Access Control"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Critical"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memastikan pengguna yang belum login tidak dapat mengakses /admin/dashboard"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Dialihkan secara otomatis ke halaman /login"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC007_PUBLIC_GUEST_PROTECTION_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\02-access-control-M02-Matr-06cda-at-membuka-halaman-internal-desktop-chromium\\attachments\\TC007-PUBLIC-GUEST-PROTECTION-STEP01-PASS-png-57feb3f7ed45e1703e5ef74c47c6d905838a8d51.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d56854e0262a7e37de6-db8de8ebd54692b3ef77",
+              "file": "02-access-control.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC008 Kasir dibatasi dari mengakses master bahan baku",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M02"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F03"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "ROLE_GUARD_KASIR"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-SEC-02"
+                    },
+                    {
+                      "type": "role",
+                      "description": "KASIR"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Access Control"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Critical"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memastikan role Kasir ditolak saat mencoba membuka halaman /bahan-baku"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Muncul kode HTTP 403 atau pesan Akses Ditolak"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5186,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:15.664Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M02"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F03"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "ROLE_GUARD_KASIR"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-SEC-02"
+                        },
+                        {
+                          "type": "role",
+                          "description": "KASIR"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Access Control"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Critical"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memastikan role Kasir ditolak saat mencoba membuka halaman /bahan-baku"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Muncul kode HTTP 403 atau pesan Akses Ditolak"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC008_KASIR_ROLE_GUARD_KASIR_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\02-access-control-M02-Matr-35397-mengakses-master-bahan-baku-desktop-chromium\\attachments\\TC008-KASIR-ROLE-GUARD-KASIR-STEP01-PASS-png-5132b91569aa9db85c5f0ca0308a9517a6e4e04c.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d56854e0262a7e37de6-ac416a2f1b3131883eb3",
+              "file": "02-access-control.spec.js",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "title": "TC009 Pemilik dibatasi dari mengakses form transaksi kasir",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M02"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F03"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "ROLE_GUARD_PEMILIK"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-SEC-03"
+                    },
+                    {
+                      "type": "role",
+                      "description": "PEMILIK"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Access Control"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "High"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memastikan role Pemilik ditolak saat mencoba membuka /transaksi/create"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Muncul status HTTP 403 Akses Ditolak"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4606,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:20.872Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M02"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F03"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "ROLE_GUARD_PEMILIK"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-SEC-03"
+                        },
+                        {
+                          "type": "role",
+                          "description": "PEMILIK"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Access Control"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "High"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memastikan role Pemilik ditolak saat mencoba membuka /transaksi/create"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Muncul status HTTP 403 Akses Ditolak"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC009_PEMILIK_ROLE_GUARD_PEMILIK_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\02-access-control-M02-Matr-4e959-gakses-form-transaksi-kasir-desktop-chromium\\attachments\\TC009-PEMILIK-ROLE-GUARD-PEMILIK-STEP01-PASS-png-74b7a374d39797f5b18df7216ef0fddaa3fe2773.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9d56854e0262a7e37de6-33da8f1b259f2a63bcc8",
+              "file": "02-access-control.spec.js",
+              "line": 33,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-master-bahan-baku.spec.js",
+      "file": "03-master-bahan-baku.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M03 Master Data Bahan Baku (Admin)",
+          "file": "03-master-bahan-baku.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC010 Admin berhasil mendaftarkan bahan baku baru",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M03"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F04"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "CREATE_BAHAN"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-BAHAN-01"
+                    },
+                    {
+                      "type": "role",
+                      "description": "ADMIN"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Positive"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "High"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Admin dapat menambahkan data bahan baku baru dengan data valid"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Bahan baku baru berhasil disimpan dan muncul di tabel bahan baku"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6439,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:25.500Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M03"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F04"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "CREATE_BAHAN"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-BAHAN-01"
+                        },
+                        {
+                          "type": "role",
+                          "description": "ADMIN"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Positive"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "High"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Admin dapat menambahkan data bahan baku baru dengan data valid"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Bahan baku baru berhasil disimpan dan muncul di tabel bahan baku"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC010_ADMIN_CREATE_BAHAN_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\03-master-bahan-baku-M03-M-63dbf-endaftarkan-bahan-baku-baru-desktop-chromium\\attachments\\TC010-ADMIN-CREATE-BAHAN-STEP01-PASS-png-6e0af6984e8f5f45c4cc379e97a21e7beb4c1ead.png"
+                        },
+                        {
+                          "name": "TC010_ADMIN_CREATE_BAHAN_STEP02_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\03-master-bahan-baku-M03-M-63dbf-endaftarkan-bahan-baku-baru-desktop-chromium\\attachments\\TC010-ADMIN-CREATE-BAHAN-STEP02-PASS-png-5d9f95418af3a3e41e9ac61c1b1f6447dbe9f500.png"
+                        },
+                        {
+                          "name": "TC010_ADMIN_CREATE_BAHAN_STEP03_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\03-master-bahan-baku-M03-M-63dbf-endaftarkan-bahan-baku-baru-desktop-chromium\\attachments\\TC010-ADMIN-CREATE-BAHAN-STEP03-PASS-png-3e4bb6714bd6e979c1b9123057ec6df3b873bffa.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "52a31ff83b3e0027828c-65fb5058a4eb2f7bc773",
+              "file": "03-master-bahan-baku.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC011 Input stok negatif ditolak oleh validasi form bahan baku",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M03"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F04"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "VALIDASI_STOK_NEGATIF"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-BAHAN-02"
+                    },
+                    {
+                      "type": "role",
+                      "description": "ADMIN"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Negative/Boundary"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Medium"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi bahwa jumlah stok awal bahan baku tidak boleh negatif"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Input stok memiliki min=\"0\" dan mencegah submit data bertanda minus"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5781,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:31.955Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M03"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F04"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "VALIDASI_STOK_NEGATIF"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-BAHAN-02"
+                        },
+                        {
+                          "type": "role",
+                          "description": "ADMIN"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Negative/Boundary"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Medium"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi bahwa jumlah stok awal bahan baku tidak boleh negatif"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Input stok memiliki min=\"0\" dan mencegah submit data bertanda minus"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC011_ADMIN_VALIDASI_STOK_NEGATIF_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\03-master-bahan-baku-M03-M-51b51-eh-validasi-form-bahan-baku-desktop-chromium\\attachments\\TC011-ADMIN-VALIDASI-STOK-NEGATIF-STEP01-PASS-png-9ef95ac4204c7e6242e56a3bf5e2ba39ab959ad6.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "52a31ff83b3e0027828c-5dc0d889da389e11840e",
+              "file": "03-master-bahan-baku.spec.js",
+              "line": 31,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04-transaksi-penjualan.spec.js",
+      "file": "04-transaksi-penjualan.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M04 Point of Sales (POS) & Transaksi Kasir",
+          "file": "04-transaksi-penjualan.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC012 Kasir mencatat transaksi penjualan hingga berhasil tersimpan",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M04"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F05"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "STORE_TRANSAKSI"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-POS-01"
+                    },
+                    {
+                      "type": "role",
+                      "description": "KASIR"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Positive/Workflow"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "Critical"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Kasir memilih menu kopi yang tersedia, mengisi nama pelanggan, dan memproses transaksi"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Transaksi berhasil disimpan dan diarahkan ke riwayat transaksi"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7496,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:37.770Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M04"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F05"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "STORE_TRANSAKSI"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-POS-01"
+                        },
+                        {
+                          "type": "role",
+                          "description": "KASIR"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Positive/Workflow"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "Critical"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Kasir memilih menu kopi yang tersedia, mengisi nama pelanggan, dan memproses transaksi"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Transaksi berhasil disimpan dan diarahkan ke riwayat transaksi"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC012_KASIR_STORE_TRANSAKSI_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\04-transaksi-penjualan-M04-5e2ae-n-hingga-berhasil-tersimpan-desktop-chromium\\attachments\\TC012-KASIR-STORE-TRANSAKSI-STEP01-PASS-png-1a007d491f1af1369682148fac80ff1bfe89e9ca.png"
+                        },
+                        {
+                          "name": "TC012_KASIR_STORE_TRANSAKSI_STEP02_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\04-transaksi-penjualan-M04-5e2ae-n-hingga-berhasil-tersimpan-desktop-chromium\\attachments\\TC012-KASIR-STORE-TRANSAKSI-STEP02-PASS-png-05b46f54e5d7565daf2d7bbf5066b2389ae28e29.png"
+                        },
+                        {
+                          "name": "TC012_KASIR_STORE_TRANSAKSI_STEP03_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\04-transaksi-penjualan-M04-5e2ae-n-hingga-berhasil-tersimpan-desktop-chromium\\attachments\\TC012-KASIR-STORE-TRANSAKSI-STEP03-PASS-png-ae3664532031e794d08702f490ca5547dc788c57.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cff8da127aff026c8267-b02ab896a052cd74c361",
+              "file": "04-transaksi-penjualan.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC013 Simpan transaksi tanpa memilih menu dicegah oleh sistem",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M04"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F05"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "EMPTY_TRANSAKSI"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-POS-02"
+                    },
+                    {
+                      "type": "role",
+                      "description": "KASIR"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Negative/Boundary"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "High"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Memverifikasi bahwa tombol simpan dinonaktifkan atau form dicegah saat keranjang kosong"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Muncul pesan peringatan keranjang belanja masih kosong"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15055,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:52:45.289Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M04"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F05"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "EMPTY_TRANSAKSI"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-POS-02"
+                        },
+                        {
+                          "type": "role",
+                          "description": "KASIR"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Negative/Boundary"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "High"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Memverifikasi bahwa tombol simpan dinonaktifkan atau form dicegah saat keranjang kosong"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Muncul pesan peringatan keranjang belanja masih kosong"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC013_KASIR_EMPTY_TRANSAKSI_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\04-transaksi-penjualan-M04-826b0-ih-menu-dicegah-oleh-sistem-desktop-chromium\\attachments\\TC013-KASIR-EMPTY-TRANSAKSI-STEP01-PASS-png-39c655bb8fa678686204746ad4d89f031aee37e9.png"
+                        },
+                        {
+                          "name": "TC013_KASIR_EMPTY_TRANSAKSI_STEP02_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\04-transaksi-penjualan-M04-826b0-ih-menu-dicegah-oleh-sistem-desktop-chromium\\attachments\\TC013-KASIR-EMPTY-TRANSAKSI-STEP02-PASS-png-6a5386b3c582fe556244173e28fb73158a947efc.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cff8da127aff026c8267-471ed7f4a9a4045dc3c9",
+              "file": "04-transaksi-penjualan.spec.js",
+              "line": 37,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05-laporan-owner.spec.js",
+      "file": "05-laporan-owner.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "M05 Laporan Finansial & Dashboard Pemilik",
+          "file": "05-laporan-owner.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC014 Pemilik melihat ringkasan omzet dan laporan penjualan",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "module",
+                      "description": "M05"
+                    },
+                    {
+                      "type": "feature",
+                      "description": "F06"
+                    },
+                    {
+                      "type": "featureName",
+                      "description": "VIEW_LAPORAN"
+                    },
+                    {
+                      "type": "requirement",
+                      "description": "REQ-LAP-01"
+                    },
+                    {
+                      "type": "role",
+                      "description": "PEMILIK"
+                    },
+                    {
+                      "type": "type",
+                      "description": "Positive"
+                    },
+                    {
+                      "type": "priority",
+                      "description": "High"
+                    },
+                    {
+                      "type": "objective",
+                      "description": "Pemilik dapat memantau total omzet, total pengeluaran modal, dan laba kotor kedai"
+                    },
+                    {
+                      "type": "expected",
+                      "description": "Halaman /laporan menampilkan ringkasan omzet finansial kedai"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3748,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-22T07:53:00.373Z",
+                      "annotations": [
+                        {
+                          "type": "module",
+                          "description": "M05"
+                        },
+                        {
+                          "type": "feature",
+                          "description": "F06"
+                        },
+                        {
+                          "type": "featureName",
+                          "description": "VIEW_LAPORAN"
+                        },
+                        {
+                          "type": "requirement",
+                          "description": "REQ-LAP-01"
+                        },
+                        {
+                          "type": "role",
+                          "description": "PEMILIK"
+                        },
+                        {
+                          "type": "type",
+                          "description": "Positive"
+                        },
+                        {
+                          "type": "priority",
+                          "description": "High"
+                        },
+                        {
+                          "type": "objective",
+                          "description": "Pemilik dapat memantau total omzet, total pengeluaran modal, dan laba kotor kedai"
+                        },
+                        {
+                          "type": "expected",
+                          "description": "Halaman /laporan menampilkan ringkasan omzet finansial kedai"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "TC014_PEMILIK_VIEW_LAPORAN_STEP01_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\05-laporan-owner-M05-Lapor-55f23-omzet-dan-laporan-penjualan-desktop-chromium\\attachments\\TC014-PEMILIK-VIEW-LAPORAN-STEP01-PASS-png-3409b24d2710f05d6ed9a4d7300ddd31a4d414a5.png"
+                        },
+                        {
+                          "name": "TC014_PEMILIK_VIEW_LAPORAN_STEP02_PASS.png",
+                          "contentType": "image/png",
+                          "path": "D:\\Programmer\\Pemrograman Web Lanjut (test)\\Pertemuan sesi 13\\SKILL-VIBE-CODE-main\\QA\\results\\artifacts\\05-laporan-owner-M05-Lapor-55f23-omzet-dan-laporan-penjualan-desktop-chromium\\attachments\\TC014-PEMILIK-VIEW-LAPORAN-STEP02-PASS-png-a64223a7916c5d054c4c164c05b6128618a52898.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "74a92ac9c3c5236def1a-2df4e5aa0f53a403bc70",
+              "file": "05-laporan-owner.spec.js",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-22T07:51:44.864Z",
+    "duration": 80705.03099999999,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

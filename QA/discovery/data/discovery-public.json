@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-11-22T07:42:23.647Z",
+  "base_url": "http://127.0.0.1:8000",
+  "role": "PUBLIC",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 30,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "PUBLIC",
+      "requested_url": "http://127.0.0.1:8000/",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/login",
+      "redirected": true,
+      "title": "Masuk — POS Kedai Kopi",
+      "headings": [
+        "H1: POS KEDAI KOPI",
+        "H2: Masuk ke Akun Anda"
+      ],
+      "navigation": [],
+      "links": [],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/login",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_pengguna",
+              "id": "nama_pengguna",
+              "label": "NAMA PENGGUNA",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: admin_kopi"
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "password",
+              "label": "KATA SANDI",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "••••••••"
+            },
+            {
+              "tag": "input",
+              "type": "checkbox",
+              "name": "remember",
+              "id": null,
+              "label": "Ingat sesi saya",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Masuk"
+          ]
+        }
+      ],
+      "buttons": [
+        "Masuk"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_PUBLIC_login.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}

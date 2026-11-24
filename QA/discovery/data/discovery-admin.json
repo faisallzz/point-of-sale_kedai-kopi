@@ -1,0 +1,6152 @@
+{
+  "generated_at": "2026-11-22T07:43:14.728Z",
+  "base_url": "http://127.0.0.1:8000",
+  "role": "ADMIN",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 30,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [
+    "http://127.0.0.1:8000/bahan-baku?page=2",
+    "http://127.0.0.1:8000/transaksi/create"
+  ],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/admin/dashboard",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/admin/dashboard",
+      "redirected": false,
+      "title": "Dashboard Administrator — POS Kedai Kopi",
+      "headings": [
+        "H1: Dashboard Administrator",
+        "H2: 🔑 Ringkasan Otoritas & Hak Akses Administrator"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "➕ Tambah Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users/create"
+        },
+        {
+          "text": "☕ Tambah Menu",
+          "href": "http://127.0.0.1:8000/menu/create"
+        },
+        {
+          "text": "Kelola Pengguna →",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Lihat Menu →",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Kelola Stok →",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Riwayat Kasir →",
+          "href": "http://127.0.0.1:8000/transaksi"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_ADMIN_admin-dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/admin/dashboard",
+      "redirected": true,
+      "title": "Dashboard Administrator — POS Kedai Kopi",
+      "headings": [
+        "H1: Dashboard Administrator",
+        "H2: 🔑 Ringkasan Otoritas & Hak Akses Administrator"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "➕ Tambah Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users/create"
+        },
+        {
+          "text": "☕ Tambah Menu",
+          "href": "http://127.0.0.1:8000/menu/create"
+        },
+        {
+          "text": "Kelola Pengguna →",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Lihat Menu →",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Kelola Stok →",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Riwayat Kasir →",
+          "href": "http://127.0.0.1:8000/transaksi"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_ADMIN_admin-dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P003",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/admin/users",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/admin/users",
+      "redirected": false,
+      "title": "Manajemen Pengguna — POS Kedai Kopi",
+      "headings": [
+        "H1: Manajemen Pengguna Sistem"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "➕ Tambah Pengguna Baru",
+          "href": "http://127.0.0.1:8000/admin/users/create"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/admin/users/1/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/admin/users/2/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/admin/users/3/edit"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": "delete-form-1",
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/admin/users/1",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        },
+        {
+          "form_index": 3,
+          "id": "delete-form-2",
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/admin/users/2",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        },
+        {
+          "form_index": 4,
+          "id": "delete-form-3",
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/admin/users/3",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "🗑️ Hapus",
+        "🗑️ Hapus",
+        "🗑️ Hapus"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "NAMA PENGGUNA",
+            "PERAN / ROLE",
+            "RIWAYAT TRANSAKSI",
+            "TERDAFTAR SEJAK",
+            "AKSI"
+          ],
+          "row_count": 3
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P003_ADMIN_admin-users.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P004",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu",
+      "redirected": false,
+      "title": "Data Master Menu — POS Kedai Kopi",
+      "headings": [
+        "H1: Daftar Menu Minuman & Kopi"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "➕ Tambah Menu Baru",
+          "href": "http://127.0.0.1:8000/menu/create"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/menu/1/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/menu/2/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/menu/3/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/menu/4/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/menu/5/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/menu/6/edit"
+        },
+        {
+          "text": "✏️ Edit",
+          "href": "http://127.0.0.1:8000/menu/7/edit"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/3",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        },
+        {
+          "form_index": 3,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/4",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        },
+        {
+          "form_index": 4,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/5",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        },
+        {
+          "form_index": 5,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/7",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "🗑️ Hapus",
+        "🗑️ Hapus",
+        "🗑️ Hapus",
+        "🗑️ Hapus"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "FOTO",
+            "NAMA MENU",
+            "HARGA JUAL",
+            "KOMPOSISI RESEP BAHAN",
+            "STATUS",
+            "AKSI"
+          ],
+          "row_count": 7
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P004_ADMIN_menu.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P005",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku",
+      "redirected": false,
+      "title": "Master Bahan Baku — POS Kedai Kopi",
+      "headings": [
+        "H1: Daftar Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "2",
+          "href": "http://127.0.0.1:8000/bahan-baku?page=2"
+        },
+        {
+          "text": "",
+          "href": "http://127.0.0.1:8000/bahan-baku?page=2"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "➕ Tambah Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku/create"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/1/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/2/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/3/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/4/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/5/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/6/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/7/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/8/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/9/edit"
+        },
+        {
+          "text": "✏️ Edit Stok",
+          "href": "http://127.0.0.1:8000/bahan-baku/10/edit"
+        },
+        {
+          "text": "Next »",
+          "href": "http://127.0.0.1:8000/bahan-baku?page=2"
+        },
+        {
+          "text": "2",
+          "href": "http://127.0.0.1:8000/bahan-baku?page=2"
+        },
+        {
+          "text": "",
+          "href": "http://127.0.0.1:8000/bahan-baku?page=2"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/4",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        },
+        {
+          "form_index": 3,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/5",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        },
+        {
+          "form_index": 4,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/8",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "🗑️ Hapus",
+        "🗑️ Hapus",
+        "🗑️ Hapus"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "NAMA BAHAN BAKU",
+            "SISA STOK",
+            "SATUAN UKURAN",
+            "HARGA BELI SATUAN",
+            "KONDISI STOK",
+            "AKSI"
+          ],
+          "row_count": 10
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P005_ADMIN_bahan-baku.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P006",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/transaksi",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/transaksi",
+      "redirected": false,
+      "title": "Riwayat Transaksi Penjualan — POS Kedai Kopi",
+      "headings": [
+        "H1: Riwayat Transaksi Penjualan"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "➕ Catat Transaksi Baru",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": "delete-form-2",
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/transaksi/2",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "🗑️ Hapus"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "NO. TRANSAKSI",
+            "KASIR PETUGAS",
+            "PELANGGAN",
+            "TANGGAL",
+            "RINCIAN ITEM",
+            "TOTAL BAYAR",
+            "AKSI"
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P006_ADMIN_transaksi.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P007",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/laporan",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/laporan",
+      "redirected": false,
+      "title": "Laporan Keuangan & Penjualan Kedai Kopi — POS Kedai Kopi",
+      "headings": [
+        "H1: Laporan Keuangan & Laba Rugi",
+        "H2: 📋 Rincian Rekapitulasi Laporan Finansial Bulanan"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "PERIODE REKAP",
+            "TOTAL TRANSAKSI",
+            "TOTAL OMSET",
+            "BIAYA BAHAN (HPP)",
+            "LABA BERSIH",
+            "MARGIN",
+            "RATA-RATA / TRX"
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P007_ADMIN_laporan.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P008",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/admin/users/create",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/admin/users/create",
+      "redirected": false,
+      "title": "Tambah Pengguna Baru — POS Kedai Kopi",
+      "headings": [
+        "H1: Tambah Pengguna Baru"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/admin/users"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/admin/users",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_pengguna",
+              "id": "nama_pengguna",
+              "label": "NAMA PENGGUNA (USERNAME) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: kasir_budi"
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "password",
+              "label": "KATA SANDI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Minimal 6 karakter"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "peran",
+              "id": "peran",
+              "label": "PERAN / HAK AKSES PENGGUNA *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Hak Akses --",
+                "Admin (Pengelolaan Pengguna, Menu, & Bahan Baku)",
+                "Kasir (Layanan Penjualan & Pencatatan Transaksi)",
+                "Pemilik (Pengawasan Omset & Laporan Penjualan)"
+              ]
+            }
+          ],
+          "buttons": [
+            "💾 Simpan Pengguna Baru"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "💾 Simpan Pengguna Baru"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P008_ADMIN_admin-users-create.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P009",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/create",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/create",
+      "redirected": false,
+      "title": "Tambah Menu Baru — POS Kedai Kopi",
+      "headings": [
+        "H1: Tambah Menu Kedai Kopi",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": "Contoh: Hazelnut Latte"
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 28000"
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN (OPSIONAL)",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "Simpan Menu Baru"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "Simpan Menu Baru"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P009_ADMIN_menu-create.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P010",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/admin/users/1/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/admin/users/1/edit",
+      "redirected": false,
+      "title": "Edit Pengguna — admin_kopi — POS Kedai Kopi",
+      "headings": [
+        "H1: Ubah Data Pengguna"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/admin/users"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/admin/users/1",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_pengguna",
+              "id": "nama_pengguna",
+              "label": "NAMA PENGGUNA (USERNAME) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "password",
+              "label": "KATA SANDI BARU (OPSIONAL)",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Kosongkan jika tidak ingin mengubah kata sandi"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "peran",
+              "id": "peran",
+              "label": "PERAN / HAK AKSES PENGGUNA *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "Admin (Pengelolaan Pengguna, Menu, & Bahan Baku)",
+                "Kasir (Layanan Penjualan & Pencatatan Transaksi)",
+                "Pemilik (Pengawasan Omset & Laporan Penjualan)"
+              ]
+            }
+          ],
+          "buttons": [
+            "💾 Simpan Perubahan"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "💾 Simpan Perubahan"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P010_ADMIN_admin-users-1-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P011",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/admin/users/2/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/admin/users/2/edit",
+      "redirected": false,
+      "title": "Edit Pengguna — kasir_lutfi — POS Kedai Kopi",
+      "headings": [
+        "H1: Ubah Data Pengguna"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/admin/users"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/admin/users/2",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_pengguna",
+              "id": "nama_pengguna",
+              "label": "NAMA PENGGUNA (USERNAME) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "password",
+              "label": "KATA SANDI BARU (OPSIONAL)",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Kosongkan jika tidak ingin mengubah kata sandi"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "peran",
+              "id": "peran",
+              "label": "PERAN / HAK AKSES PENGGUNA *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "Admin (Pengelolaan Pengguna, Menu, & Bahan Baku)",
+                "Kasir (Layanan Penjualan & Pencatatan Transaksi)",
+                "Pemilik (Pengawasan Omset & Laporan Penjualan)"
+              ]
+            }
+          ],
+          "buttons": [
+            "💾 Simpan Perubahan"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "💾 Simpan Perubahan"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P011_ADMIN_admin-users-2-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P012",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/admin/users/3/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/admin/users/3/edit",
+      "redirected": false,
+      "title": "Edit Pengguna — owner_kedai — POS Kedai Kopi",
+      "headings": [
+        "H1: Ubah Data Pengguna"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/admin/users"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/admin/users/3",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_pengguna",
+              "id": "nama_pengguna",
+              "label": "NAMA PENGGUNA (USERNAME) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "password",
+              "label": "KATA SANDI BARU (OPSIONAL)",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Kosongkan jika tidak ingin mengubah kata sandi"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "peran",
+              "id": "peran",
+              "label": "PERAN / HAK AKSES PENGGUNA *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "Admin (Pengelolaan Pengguna, Menu, & Bahan Baku)",
+                "Kasir (Layanan Penjualan & Pencatatan Transaksi)",
+                "Pemilik (Pengawasan Omset & Laporan Penjualan)"
+              ]
+            }
+          ],
+          "buttons": [
+            "💾 Simpan Perubahan"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "💾 Simpan Perubahan"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P012_ADMIN_admin-users-3-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P013",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/1/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/1/edit",
+      "redirected": false,
+      "title": "Edit Menu — Espresso — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Menu: Espresso",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/1",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[0][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[0][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[1][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[1][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "🗑️",
+            "🗑️",
+            "Simpan Perubahan Menu"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "🗑️",
+        "🗑️",
+        "Simpan Perubahan Menu"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P013_ADMIN_menu-1-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P014",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/2/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/2/edit",
+      "redirected": false,
+      "title": "Edit Menu — Caffe Latte — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Menu: Caffe Latte",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/2",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[0][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[0][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[1][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[1][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[2][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[2][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "Simpan Perubahan Menu"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "Simpan Perubahan Menu"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P014_ADMIN_menu-2-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P015",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/3/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/3/edit",
+      "redirected": false,
+      "title": "Edit Menu — Americano — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Menu: Americano",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/3",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[0][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[0][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[1][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[1][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "🗑️",
+            "🗑️",
+            "Simpan Perubahan Menu"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "🗑️",
+        "🗑️",
+        "Simpan Perubahan Menu"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P015_ADMIN_menu-3-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P016",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/4/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/4/edit",
+      "redirected": false,
+      "title": "Edit Menu — Cappuccino — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Menu: Cappuccino",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/4",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[0][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[0][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[1][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[1][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[2][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[2][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[3][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[3][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "Simpan Perubahan Menu"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "Simpan Perubahan Menu"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P016_ADMIN_menu-4-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P017",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/5/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/5/edit",
+      "redirected": false,
+      "title": "Edit Menu — Caramel Macchiato — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Menu: Caramel Macchiato",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/5",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[0][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[0][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[1][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[1][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[2][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[2][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[3][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[3][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[4][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[4][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "Simpan Perubahan Menu"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "Simpan Perubahan Menu"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P017_ADMIN_menu-5-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P018",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/6/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/6/edit",
+      "redirected": false,
+      "title": "Edit Menu — Mocha — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Menu: Mocha",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/6",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[0][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[0][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[1][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[1][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[2][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[2][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[3][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[3][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "Simpan Perubahan Menu"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "Simpan Perubahan Menu"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P018_ADMIN_menu-6-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P019",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/menu/7/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu/7/edit",
+      "redirected": false,
+      "title": "Edit Menu — Cold Brew — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Menu: Cold Brew",
+        "H2: 1. INFORMASI DASAR PRODUK",
+        "H2: 2. KOMPOSISI RESEP BAHAN BAKU"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/menu/7",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_menu",
+              "id": "nama_menu",
+              "label": "NAMA MENU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_jual",
+              "id": "harga_jual",
+              "label": "HARGA JUAL (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "file",
+              "name": "gambar",
+              "id": "gambar",
+              "label": "FOTO PRODUK MINUMAN",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[0][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[0][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[1][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[1][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "komposisi[2][bahan_baku_id]",
+              "id": null,
+              "label": "",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null,
+              "options": [
+                "-- Pilih Bahan Baku --",
+                "Air Mineral Seduh (satuan: ml)",
+                "Biji Kopi Arabika (satuan: gram)",
+                "Bubuk Kakao (satuan: gram)",
+                "Es Batu Kristal (satuan: gram)",
+                "Gula Aren Cair (satuan: ml)",
+                "Gula Pasir Cair (satuan: ml)",
+                "Saus Cokelat (satuan: ml)",
+                "Sirup Hazelnut (satuan: ml)",
+                "Sirup Karamel (satuan: ml)",
+                "Sirup Vanila (satuan: ml)",
+                "Susu Segar UHT (satuan: ml)"
+              ]
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "komposisi[2][jumlah_penggunaan]",
+              "id": null,
+              "label": "Contoh: 18",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 18"
+            }
+          ],
+          "buttons": [
+            "➕ Tambah Bahan",
+            "🗑️",
+            "🗑️",
+            "🗑️",
+            "Simpan Perubahan Menu"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "➕ Tambah Bahan",
+        "🗑️",
+        "🗑️",
+        "🗑️",
+        "Simpan Perubahan Menu"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P019_ADMIN_menu-7-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P020",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/create",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/create",
+      "redirected": false,
+      "title": "Tambah Bahan Baku Baru — POS Kedai Kopi",
+      "headings": [
+        "H1: Tambah Bahan Baku Kedai"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: Sirup Karamel"
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "JUMLAH STOK AWAL *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 1000"
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN (GRAM, ML, PCS) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: ml"
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP)",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Contoh: 220"
+            }
+          ],
+          "buttons": [
+            "Simpan Bahan"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Bahan"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P020_ADMIN_bahan-baku-create.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P021",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/1/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/1/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Biji Kopi Arabika — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/1",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P021_ADMIN_bahan-baku-1-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P022",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/2/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/2/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Susu Segar UHT — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/2",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P022_ADMIN_bahan-baku-2-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P023",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/3/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/3/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Air Mineral Seduh — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/3",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P023_ADMIN_bahan-baku-3-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P024",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/4/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/4/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Gula Aren Cair — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/4",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P024_ADMIN_bahan-baku-4-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P025",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/5/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/5/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Gula Pasir Cair — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/5",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P025_ADMIN_bahan-baku-5-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P026",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/6/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/6/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Sirup Karamel — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/6",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P026_ADMIN_bahan-baku-6-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P027",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/7/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/7/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Sirup Vanila — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/7",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P027_ADMIN_bahan-baku-7-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P028",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/8/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/8/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Sirup Hazelnut — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/8",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P028_ADMIN_bahan-baku-8-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P029",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/9/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/9/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Saus Cokelat — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/9",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P029_ADMIN_bahan-baku-9-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P030",
+      "role": "ADMIN",
+      "requested_url": "http://127.0.0.1:8000/bahan-baku/10/edit",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/bahan-baku/10/edit",
+      "redirected": false,
+      "title": "Edit Bahan Baku — Bubuk Kakao — POS Kedai Kopi",
+      "headings": [
+        "H1: Edit Data & Sisa Stok Bahan Baku"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/admin/dashboard"
+        },
+        {
+          "text": "Pengguna",
+          "href": "http://127.0.0.1:8000/admin/users"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Bahan Baku",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "← Kembali",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        },
+        {
+          "text": "Batal",
+          "href": "http://127.0.0.1:8000/bahan-baku"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/bahan-baku/10",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_bahan_baku",
+              "id": "nama_bahan_baku",
+              "label": "NAMA BAHAN BAKU *",
+              "required": true,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "stok",
+              "id": "stok",
+              "label": "SISA STOK SAAT INI *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "satuan",
+              "id": "satuan",
+              "label": "SATUAN UKURAN *",
+              "required": true,
+              "maxlength": 20,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "number",
+              "name": "harga_satuan",
+              "id": "harga_satuan",
+              "label": "HARGA BELI PER SATUAN (RP) *",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan Perubahan Stok"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Simpan Perubahan Stok"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P030_ADMIN_bahan-baku-10-edit.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}

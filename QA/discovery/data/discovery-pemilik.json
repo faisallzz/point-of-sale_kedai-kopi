@@ -1,0 +1,419 @@
+{
+  "generated_at": "2026-11-22T07:43:37.298Z",
+  "base_url": "http://127.0.0.1:8000",
+  "role": "PEMILIK",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 30,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "PEMILIK",
+      "requested_url": "http://127.0.0.1:8000/pemilik/dashboard",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/pemilik/dashboard",
+      "redirected": false,
+      "title": "Dashboard Pemilik — POS Kedai Kopi",
+      "headings": [
+        "H1: Dashboard Pemilik",
+        "H2: 📈 Ringkasan Laporan Laba Rugi Terkini"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "📊 Buka Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Rekap Omset →",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Lihat Seluruh Laporan →",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "PERIODE BULAN",
+            "TOTAL TRANSAKSI",
+            "TOTAL OMSET",
+            "PENGELUARAN BAHAN (HPP)",
+            "LABA BERSIH",
+            "MARGIN"
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_PEMILIK_pemilik-dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "PEMILIK",
+      "requested_url": "http://127.0.0.1:8000/",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/pemilik/dashboard",
+      "redirected": true,
+      "title": "Dashboard Pemilik — POS Kedai Kopi",
+      "headings": [
+        "H1: Dashboard Pemilik",
+        "H2: 📈 Ringkasan Laporan Laba Rugi Terkini"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "📊 Buka Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Rekap Omset →",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Lihat Seluruh Laporan →",
+          "href": "http://127.0.0.1:8000/laporan"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "PERIODE BULAN",
+            "TOTAL TRANSAKSI",
+            "TOTAL OMSET",
+            "PENGELUARAN BAHAN (HPP)",
+            "LABA BERSIH",
+            "MARGIN"
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_PEMILIK_pemilik-dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P003",
+      "role": "PEMILIK",
+      "requested_url": "http://127.0.0.1:8000/laporan",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/laporan",
+      "redirected": false,
+      "title": "Laporan Keuangan & Penjualan Kedai Kopi — POS Kedai Kopi",
+      "headings": [
+        "H1: Laporan Keuangan & Laba Rugi",
+        "H2: 📋 Rincian Rekapitulasi Laporan Finansial Bulanan"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "PERIODE REKAP",
+            "TOTAL TRANSAKSI",
+            "TOTAL OMSET",
+            "BIAYA BAHAN (HPP)",
+            "LABA BERSIH",
+            "MARGIN",
+            "RATA-RATA / TRX"
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P003_PEMILIK_laporan.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P004",
+      "role": "PEMILIK",
+      "requested_url": "http://127.0.0.1:8000/menu",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu",
+      "redirected": false,
+      "title": "Data Master Menu — POS Kedai Kopi",
+      "headings": [
+        "H1: Daftar Menu Minuman & Kopi"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan Penjualan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Data Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/pemilik/dashboard"
+        },
+        {
+          "text": "Laporan",
+          "href": "http://127.0.0.1:8000/laporan"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "FOTO",
+            "NAMA MENU",
+            "HARGA JUAL",
+            "KOMPOSISI RESEP BAHAN",
+            "STATUS"
+          ],
+          "row_count": 7
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P004_PEMILIK_menu.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}

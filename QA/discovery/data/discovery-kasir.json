@@ -1,0 +1,661 @@
+{
+  "generated_at": "2026-11-22T07:43:27.665Z",
+  "base_url": "http://127.0.0.1:8000",
+  "role": "KASIR",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 30,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "KASIR",
+      "requested_url": "http://127.0.0.1:8000/kasir/dashboard",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/kasir/dashboard",
+      "redirected": false,
+      "title": "Dashboard Kasir — POS Kedai Kopi",
+      "headings": [
+        "H1: Dashboard Kasir",
+        "H2: 📋 Menu Terdaftar Kedai Kopi"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "➕ Catat Transaksi Baru",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Lihat Riwayat →",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Daftar Menu →",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Lihat Semua Menu →",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_KASIR_kasir-dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "KASIR",
+      "requested_url": "http://127.0.0.1:8000/",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/kasir/dashboard",
+      "redirected": true,
+      "title": "Dashboard Kasir — POS Kedai Kopi",
+      "headings": [
+        "H1: Dashboard Kasir",
+        "H2: 📋 Menu Terdaftar Kedai Kopi"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "➕ Catat Transaksi Baru",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Lihat Riwayat →",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "Daftar Menu →",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Lihat Semua Menu →",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Pesan",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_KASIR_kasir-dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P003",
+      "role": "KASIR",
+      "requested_url": "http://127.0.0.1:8000/menu",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/menu",
+      "redirected": false,
+      "title": "Data Master Menu — POS Kedai Kopi",
+      "headings": [
+        "H1: Daftar Menu Minuman & Kopi"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "FOTO",
+            "NAMA MENU",
+            "HARGA JUAL",
+            "KOMPOSISI RESEP BAHAN",
+            "STATUS"
+          ],
+          "row_count": 7
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P003_KASIR_menu.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P004",
+      "role": "KASIR",
+      "requested_url": "http://127.0.0.1:8000/transaksi",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/transaksi",
+      "redirected": false,
+      "title": "Riwayat Transaksi Penjualan — POS Kedai Kopi",
+      "headings": [
+        "H1: Riwayat Transaksi Penjualan"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "➕ Catat Transaksi Baru",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": "delete-form-2",
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/transaksi/2",
+          "fields": [],
+          "buttons": [
+            "🗑️ Hapus"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "🗑️ Hapus"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "NO",
+            "NO. TRANSAKSI",
+            "KASIR PETUGAS",
+            "PELANGGAN",
+            "TANGGAL",
+            "RINCIAN ITEM",
+            "TOTAL BAYAR",
+            "AKSI"
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P004_KASIR_transaksi.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P005",
+      "role": "KASIR",
+      "requested_url": "http://127.0.0.1:8000/transaksi/create",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/transaksi/create",
+      "redirected": false,
+      "title": "Catat Transaksi Kasir — POS Kedai Kopi",
+      "headings": [
+        "H1: Catat Transaksi",
+        "H2: PILIHAN MENU KOPI (7)",
+        "H3: Espresso",
+        "H3: Caffe Latte",
+        "H3: Americano",
+        "H3: Cappuccino",
+        "H3: Caramel Macchiato",
+        "H3: Mocha",
+        "H3: Cold Brew",
+        "H2: Pesanan Pelanggan"
+      ],
+      "navigation": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        }
+      ],
+      "links": [
+        {
+          "text": "☕ POS Kedai Kopi",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Daftar Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Riwayat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "Dashboard",
+          "href": "http://127.0.0.1:8000/kasir/dashboard"
+        },
+        {
+          "text": "Menu",
+          "href": "http://127.0.0.1:8000/menu"
+        },
+        {
+          "text": "Transaksi",
+          "href": "http://127.0.0.1:8000/transaksi"
+        },
+        {
+          "text": "+ Catat",
+          "href": "http://127.0.0.1:8000/transaksi/create"
+        },
+        {
+          "text": "← Riwayat",
+          "href": "http://127.0.0.1:8000/transaksi"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/logout",
+          "fields": [],
+          "buttons": [
+            "Keluar"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": "pos-form",
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/transaksi",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "nama_pelanggan",
+              "id": "nama_pelanggan",
+              "label": "NAMA PELANGGAN",
+              "required": false,
+              "maxlength": 100,
+              "pattern": null,
+              "placeholder": "Pelanggan Umum"
+            }
+          ],
+          "buttons": [
+            "Kosongkan",
+            "💵 Tunai",
+            "📱 QRIS",
+            "💳 Simpan Transaksi"
+          ]
+        }
+      ],
+      "buttons": [
+        "Keluar",
+        "Kopi Espresso Rp 18.000 Tambah +",
+        "+",
+        "Kopi Caffe Latte Rp 24.000 Tambah +",
+        "+",
+        "Kopi Americano Rp 20.000 Tambah +",
+        "+",
+        "Kopi Cappuccino Rp 25.000 Tambah +",
+        "+",
+        "Kopi Caramel Macchiato Rp 28.000 Tambah +",
+        "+",
+        "Kopi Mocha Rp 27.000 Tambah +",
+        "+",
+        "Kopi Cold Brew Rp 26.000 Tambah +",
+        "+",
+        "💵 Tunai",
+        "📱 QRIS",
+        "💳 Simpan Transaksi"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P005_KASIR_transaksi-create.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}

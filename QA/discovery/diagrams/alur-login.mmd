@@ -1,0 +1,10 @@
+flowchart TD
+    Start([Pengguna Mengakses /login]) --> InputCred[Input Nama Pengguna & Kata Sandi]
+    InputCred --> Submit[Klik Tombol Masuk]
+    Submit --> CheckAuth{Kredensial Valid?}
+    CheckAuth -- Tidak --> ShowError[Tampilkan Pesan Kredensial Tidak Sesuai]
+    ShowError --> InputCred
+    CheckAuth -- Ya --> CheckRole{Identifikasi Role Pengguna}
+    CheckRole -- Admin --> AdminDash[/admin/dashboard]
+    CheckRole -- Kasir --> KasirDash[/kasir/dashboard]
+    CheckRole -- Pemilik --> PemilikDash[/pemilik/dashboard]
