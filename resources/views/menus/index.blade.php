@@ -10,7 +10,7 @@
                 <span>☕</span> Master Data Menu
             </div>
             <h1 class="text-2xl font-extrabold text-stone-800">Daftar Menu Minuman & Kopi</h1>
-            <p class="text-xs text-stone-500 mt-0.5">Daftar menu minuman kedai kopi yang dapat dipesan oleh kasir dan dipantau oleh pemilik.</p>
+            <p class="text-xs text-stone-500 mt-0.5">Daftar menu kedai kopi berkategori yang dapat dipesan oleh kasir dan dipantau oleh pemilik.</p>
         </div>
         @if(auth()->user()->isAdmin())
             <div>
@@ -21,6 +21,33 @@
         @endif
     </div>
 
+    <!-- Filter Kategori & Pencarian Menu -->
+    <form method="GET" action="{{ route('menus.index') }}" class="bg-white p-4 rounded-2xl border border-stone-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-1.5">
+            <a href="{{ route('menus.index') }}" class="px-3 py-1 rounded-full text-xs font-bold border transition {{ !request('kategori') ? 'bg-amber-900 text-white border-amber-900' : 'bg-stone-100 text-stone-700 border-stone-200 hover:bg-stone-200' }}">
+                Semua Kategori
+            </a>
+            @foreach($kategoris as $kat)
+                <a href="{{ route('menus.index', array_merge(request()->except('page'), ['kategori' => $kat])) }}" class="px-3 py-1 rounded-full text-xs font-bold border transition {{ request('kategori') === $kat ? 'bg-amber-900 text-white border-amber-900' : 'bg-stone-100 text-stone-700 border-stone-200 hover:bg-stone-200' }}">
+                    {{ $kat }}
+                </a>
+            @endforeach
+        </div>
+        <div class="flex items-center gap-2">
+            @if(request('kategori'))
+                <input type="hidden" name="kategori" value="{{ request('kategori') }}">
+            @endif
+            <input
+                type="text"
+                name="search"
+                value="{{ request('search') }}"
+                placeholder="Cari nama menu..."
+                class="px-3 py-1.5 rounded-xl border border-stone-300 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500"
+            >
+            <button type="submit" class="px-3 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold transition">Cari</button>
+        </div>
+    </form>
+
     <div class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
         <div class="overflow-x-auto">
             <table class="w-full text-left text-xs divide-y divide-stone-200">
@@ -28,7 +55,7 @@
                     <tr>
                         <th class="px-5 py-3.5">No</th>
                         <th class="px-5 py-3.5">Foto</th>
-                        <th class="px-5 py-3.5">Nama Menu</th>
+                        <th class="px-5 py-3.5">Nama Menu & Kategori</th>
                         <th class="px-5 py-3.5">Harga Jual</th>
                         <th class="px-5 py-3.5">Komposisi Resep Bahan</th>
                         <th class="px-5 py-3.5">Status</th>
@@ -46,8 +73,11 @@
                             <td class="px-5 py-4">
                                 <img src="{{ $menu->gambar_url }}" alt="{{ $menu->nama_menu }}" class="w-11 h-11 rounded-xl object-cover border border-stone-200 shadow-xs">
                             </td>
-                            <td class="px-5 py-4 font-bold text-stone-800 text-sm">
-                                {{ $menu->nama_menu }}
+                            <td class="px-5 py-4">
+                                <div class="font-bold text-stone-800 text-sm">{{ $menu->nama_menu }}</div>
+                                <span class="inline-block mt-1 px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-bold">
+                                    {{ $menu->kategori ?: 'Kopi' }}
+                                </span>
                             </td>
                             <td class="px-5 py-4">
                                 <div class="font-extrabold text-emerald-700 text-sm">
@@ -70,7 +100,11 @@
                                 @endforelse
                             </td>
                             <td class="px-5 py-4">
-                                @if($menu->is_tersedia)
+                                @if($menu->is_aktif === false)
+                                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-stone-200 text-stone-700 border border-stone-300 font-bold text-[10px] uppercase">
+                                        <span>⏸</span> Nonaktif
+                                    </span>
+                                @elseif($menu->is_tersedia)
                                     <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-[10px] uppercase">
                                         <span>●</span> Aktif Dijual
                                         @if($menu->stok_porsi !== null)
@@ -89,7 +123,7 @@
                                         <a
                                             href="{{ route('menus.edit', $menu) }}"
                                             class="px-2.5 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold text-xs border border-stone-300 transition"
-                                            title="Edit nama, harga, resep, atau gambar menu"
+                                            title="Edit nama, kategori, harga, resep, atau gambar menu"
                                         >
                                             ✏️ Edit
                                         </a>
@@ -98,7 +132,8 @@
                                             <form
                                                 action="{{ route('menus.destroy', $menu) }}"
                                                 method="POST"
-                                                onsubmit="return confirm('Apakah Anda yakin ingin menghapus menu {{ $menu->nama_menu }}? Tindakan ini tidak dapat dibatalkan.');"
+                                                data-nama="{{ $menu->nama_menu }}"
+                                                onsubmit="return confirm('Apakah Anda yakin ingin menghapus menu ' + this.dataset.nama + '? Tindakan ini tidak dapat dibatalkan.');"
                                                 class="inline"
                                             >
                                                 @csrf
@@ -125,7 +160,7 @@
                         </tr>
                     @empty
                         <tr>
-                            <td colspan="{{ auth()->user()->isAdmin() ? '7' : '6' }}" class="px-5 py-8 text-center text-stone-400">Belum ada menu yang terdaftar.</td>
+                            <td colspan="{{ auth()->user()->isAdmin() ? '7' : '6' }}" class="px-5 py-8 text-center text-stone-400">Belum ada menu yang sesuai.</td>
                         </tr>
                     @endforelse
                 </tbody>

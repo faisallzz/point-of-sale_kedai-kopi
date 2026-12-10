@@ -19,11 +19,13 @@ class BahanBaku extends Model
         'stok',
         'satuan',
         'harga_satuan',
+        'stok_minimum',
     ];
 
     protected $casts = [
         'stok' => 'decimal:2',
         'harga_satuan' => 'decimal:2',
+        'stok_minimum' => 'decimal:2',
     ];
 
     /**
@@ -35,6 +37,11 @@ class BahanBaku extends Model
             get: function (): string {
                 if ($this->stok <= 0) {
                     return 'Habis';
+                }
+
+                // Gunakan ambang batas stok minimum kustom jika diatur oleh Admin
+                if ($this->stok_minimum !== null && (float) $this->stok_minimum > 0) {
+                    return (float) $this->stok < (float) $this->stok_minimum ? 'Perlu Ditambah' : 'Aman';
                 }
 
                 $satuan = strtolower(trim((string) $this->satuan));
@@ -92,5 +99,13 @@ class BahanBaku extends Model
     public function komposisiMenus(): HasMany
     {
         return $this->hasMany(KomposisiMenu::class, 'bahan_baku_id');
+    }
+
+    /**
+     * Relasi One-to-Many ke riwayat kartu mutasi stok bahan baku.
+     */
+    public function mutasiBahanBakus(): HasMany
+    {
+        return $this->hasMany(MutasiBahanBaku::class, 'bahan_baku_id');
     }
 }

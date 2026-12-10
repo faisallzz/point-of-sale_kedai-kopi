@@ -14,14 +14,24 @@ class Menu extends Model
 
     protected $table = 'menus';
 
+    public const KATEGORI_LIST = [
+        'Kopi',
+        'Non-Kopi',
+        'Manual Brew',
+        'Makanan/Snack',
+    ];
+
     protected $fillable = [
         'nama_menu',
+        'kategori',
         'harga_jual',
         'gambar',
+        'is_aktif',
     ];
 
     protected $casts = [
         'harga_jual' => 'decimal:2',
+        'is_aktif' => 'boolean',
     ];
 
     /**
@@ -82,6 +92,10 @@ class Menu extends Model
     {
         return Attribute::make(
             get: function (): bool {
+                if ($this->is_aktif === false) {
+                    return false;
+                }
+
                 $porsi = $this->stok_porsi;
 
                 return $porsi === null || $porsi > 0;

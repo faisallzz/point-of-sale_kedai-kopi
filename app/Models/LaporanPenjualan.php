@@ -15,19 +15,59 @@ class LaporanPenjualan extends Model
 
     protected $fillable = [
         'bulan',
+        'tahun',
         'total_pendapatan',
         'total_pengeluaran',
         'total_keuntungan',
         'total_transaksi',
+        'status_tutup_buku',
     ];
 
     protected $casts = [
         'bulan' => 'integer',
+        'tahun' => 'integer',
         'total_pendapatan' => 'decimal:2',
         'total_pengeluaran' => 'decimal:2',
         'total_keuntungan' => 'decimal:2',
         'total_transaksi' => 'integer',
+        'status_tutup_buku' => 'boolean',
     ];
+
+    protected static function booted(): void
+    {
+        static::creating(function (LaporanPenjualan $laporan): void {
+            if (empty($laporan->tahun)) {
+                $laporan->tahun = (int) date('Y');
+            }
+        });
+    }
+
+    /**
+     * Accessor nama bulan dalam Bahasa Indonesia.
+     */
+    protected function namaBulan(): Attribute
+    {
+        return Attribute::make(
+            get: function (): string {
+                $daftarBulan = [
+                    1 => 'Januari',
+                    2 => 'Februari',
+                    3 => 'Maret',
+                    4 => 'April',
+                    5 => 'Mei',
+                    6 => 'Juni',
+                    7 => 'Juli',
+                    8 => 'Agustus',
+                    9 => 'September',
+                    10 => 'Oktober',
+                    11 => 'November',
+                    12 => 'Desember',
+                ];
+
+                return $daftarBulan[(int) $this->bulan] ?? 'Bulan ke-'.$this->bulan;
+            }
+        );
+    }
 
     /**
      * Accessor persentase margin keuntungan terhadap omset penjualan.

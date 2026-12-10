@@ -16,11 +16,16 @@ class DetailTransaksi extends Model
         'transaksi_penjualan_id',
         'menu_id',
         'jumlah',
+        'harga_satuan',
+        'hpp_satuan',
         'subtotal',
+        'catatan_item',
     ];
 
     protected $casts = [
         'jumlah' => 'integer',
+        'harga_satuan' => 'decimal:2',
+        'hpp_satuan' => 'decimal:2',
         'subtotal' => 'decimal:2',
     ];
 

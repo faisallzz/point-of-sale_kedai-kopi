@@ -17,15 +17,26 @@ class TransaksiPenjualan extends Model
     protected $fillable = [
         'user_id',
         'laporan_penjualan_id',
+        'shift_kasir_id',
         'nomor_transaksi',
         'nama_pelanggan',
         'tanggal_transaksi',
+        'metode_pembayaran',
+        'subtotal_kotor',
+        'diskon_nominal',
+        'kode_promo',
         'total_bayar',
+        'uang_diterima',
+        'uang_kembalian',
     ];
 
     protected $casts = [
         'tanggal_transaksi' => 'datetime',
+        'subtotal_kotor' => 'decimal:2',
+        'diskon_nominal' => 'decimal:2',
         'total_bayar' => 'decimal:2',
+        'uang_diterima' => 'decimal:2',
+        'uang_kembalian' => 'decimal:2',
     ];
 
     /**
@@ -42,6 +53,14 @@ class TransaksiPenjualan extends Model
     public function laporanPenjualan(): BelongsTo
     {
         return $this->belongsTo(LaporanPenjualan::class, 'laporan_penjualan_id');
+    }
+
+    /**
+     * Relasi BelongsTo: Transaksi tercatat pada satu shift kasir (opsional/nullable).
+     */
+    public function shiftKasir(): BelongsTo
+    {
+        return $this->belongsTo(ShiftKasir::class, 'shift_kasir_id');
     }
 
     /**
@@ -65,7 +84,10 @@ class TransaksiPenjualan extends Model
 
                 $totalHpp = 0.0;
                 foreach ($details as $detail) {
-                    if ($detail->menu) {
+                    $hppPerUnit = (float) ($detail->hpp_satuan ?? 0);
+                    if ($hppPerUnit > 0) {
+                        $totalHpp += ($hppPerUnit * (int) $detail->jumlah);
+                    } elseif ($detail->menu) {
                         $totalHpp += ((float) $detail->menu->biaya_hpp * (int) $detail->jumlah);
                     }
                 }

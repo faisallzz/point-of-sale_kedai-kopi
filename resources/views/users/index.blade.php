@@ -84,6 +84,8 @@
                                         id="delete-form-{{ $user->id }}"
                                         method="POST"
                                         action="{{ route('admin.users.destroy', $user) }}"
+                                        data-nama="{{ $user->nama_pengguna }}"
+                                        onsubmit="return confirm('Apakah Anda yakin ingin menghapus pengguna ' + this.dataset.nama + '? Tindakan ini tidak dapat dibatalkan.');"
                                         class="inline"
                                     >
                                         @csrf
@@ -91,6 +93,7 @@
                                         <button
                                             type="submit"
                                             class="px-2.5 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold text-xs border border-rose-200 transition delete-btn"
+                                            title="Hapus pengguna"
                                         >
                                             🗑️ Hapus
                                         </button>

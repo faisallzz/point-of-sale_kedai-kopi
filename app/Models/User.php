@@ -69,4 +69,20 @@ class User extends Authenticatable
     {
         return $this->hasMany(TransaksiPenjualan::class, 'user_id');
     }
+
+    /**
+     * Relasi One-to-Many: 1 pengguna/kasir memiliki riwayat sesi shift kasir.
+     */
+    public function shiftKasirs(): HasMany
+    {
+        return $this->hasMany(ShiftKasir::class, 'user_id');
+    }
+
+    /**
+     * Relasi One-to-Many: 1 pengguna dapat mencatat riwayat mutasi stok bahan baku.
+     */
+    public function mutasiBahanBakus(): HasMany
+    {
+        return $this->hasMany(MutasiBahanBaku::class, 'user_id');
+    }
 }

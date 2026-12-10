@@ -13,16 +13,27 @@ use Illuminate\View\View;
 class MenuController extends Controller
 {
     /**
-     * Menampilkan daftar menu (bisa dilihat oleh Admin, Kasir, dan Pemilik).
+     * Menampilkan daftar menu (bisa dilihat oleh Admin, Kasir, dan Pemilik) dengan pencarian & filter kategori.
      */
-    public function index(): View
+    public function index(Request $request): View
     {
-        $menus = Menu::with('komposisiMenus.bahanBaku')
+        $query = Menu::with('komposisiMenus.bahanBaku')
             ->withCount('detailTransaksis')
-            ->orderBy('id', 'asc')
-            ->paginate(10);
+            ->orderBy('id', 'asc');
 
-        return view('menus.index', compact('menus'));
+        if ($request->filled('search')) {
+            $search = trim((string) $request->input('search'));
+            $query->where('nama_menu', 'like', '%'.$search.'%');
+        }
+
+        if ($request->filled('kategori')) {
+            $query->where('kategori', $request->input('kategori'));
+        }
+
+        $menus = $query->paginate(10)->withQueryString();
+        $kategoris = Menu::KATEGORI_LIST;
+
+        return view('menus.index', compact('menus', 'kategoris'));
     }
 
     /**
@@ -31,18 +42,21 @@ class MenuController extends Controller
     public function create(): View
     {
         $bahanBakus = BahanBaku::orderBy('nama_bahan_baku', 'asc')->get();
+        $kategoris = Menu::KATEGORI_LIST;
 
-        return view('menus.create', compact('bahanBakus'));
+        return view('menus.create', compact('bahanBakus', 'kategoris'));
     }
 
     /**
-     * Simpan menu baru beserta gambar dan komposisi resep bahan (Khusus Admin).
+     * Simpan menu baru beserta kategori, status aktif, gambar, dan komposisi resep bahan (Khusus Admin).
      */
     public function store(Request $request): RedirectResponse
     {
         $validated = $request->validate([
             'nama_menu' => ['required', 'string', 'max:100'],
+            'kategori' => ['nullable', 'string', 'max:50'],
             'harga_jual' => ['required', 'numeric', 'min:0'],
+            'is_aktif' => ['nullable', 'boolean'],
             'gambar' => ['nullable', 'image', 'mimes:jpeg,jpg,png,webp', 'max:2048'],
             'komposisi' => ['nullable', 'array'],
             'komposisi.*.bahan_baku_id' => ['required_with:komposisi', 'integer', 'exists:bahan_bakus,id'],
@@ -50,6 +64,7 @@ class MenuController extends Controller
         ], [
             'nama_menu.required' => 'Nama menu wajib diisi.',
             'nama_menu.max' => 'Nama menu maksimal 100 karakter.',
+            'kategori.max' => 'Kategori maksimal 50 karakter.',
             'harga_jual.required' => 'Harga jual wajib diisi.',
             'harga_jual.numeric' => 'Harga jual harus berupa angka.',
             'harga_jual.min' => 'Harga jual minimal Rp 0.',
@@ -72,11 +87,16 @@ class MenuController extends Controller
             $gambarPath = 'images/menu/uploads/'.$fileName;
         }
 
-        DB::transaction(function () use ($validated, $gambarPath) {
+        $kategori = trim((string) ($validated['kategori'] ?? '')) ?: 'Kopi';
+        $isAktif = $request->has('is_aktif') ? $request->boolean('is_aktif') : true;
+
+        DB::transaction(function () use ($validated, $gambarPath, $kategori, $isAktif) {
             $menu = Menu::create([
                 'nama_menu' => $validated['nama_menu'],
+                'kategori' => $kategori,
                 'harga_jual' => $validated['harga_jual'],
                 'gambar' => $gambarPath,
+                'is_aktif' => $isAktif,
             ]);
 
             if (! empty($validated['komposisi'])) {
@@ -109,18 +129,21 @@ class MenuController extends Controller
     {
         $menu->load('komposisiMenus.bahanBaku');
         $bahanBakus = BahanBaku::orderBy('nama_bahan_baku', 'asc')->get();
+        $kategoris = Menu::KATEGORI_LIST;
 
-        return view('menus.edit', compact('menu', 'bahanBakus'));
+        return view('menus.edit', compact('menu', 'bahanBakus', 'kategoris'));
     }
 
     /**
-     * Perbarui data menu, gambar, dan resep komposisi (Khusus Admin).
+     * Perbarui data menu, kategori, status aktif, gambar, dan resep komposisi (Khusus Admin).
      */
     public function update(Request $request, Menu $menu): RedirectResponse
     {
         $validated = $request->validate([
             'nama_menu' => ['required', 'string', 'max:100'],
+            'kategori' => ['nullable', 'string', 'max:50'],
             'harga_jual' => ['required', 'numeric', 'min:0'],
+            'is_aktif' => ['nullable', 'boolean'],
             'gambar' => ['nullable', 'image', 'mimes:jpeg,jpg,png,webp', 'max:2048'],
             'komposisi' => ['nullable', 'array'],
             'komposisi.*.bahan_baku_id' => ['required_with:komposisi', 'integer', 'exists:bahan_bakus,id'],
@@ -128,6 +151,7 @@ class MenuController extends Controller
         ], [
             'nama_menu.required' => 'Nama menu wajib diisi.',
             'nama_menu.max' => 'Nama menu maksimal 100 karakter.',
+            'kategori.max' => 'Kategori maksimal 50 karakter.',
             'harga_jual.required' => 'Harga jual wajib diisi.',
             'harga_jual.numeric' => 'Harga jual harus berupa angka.',
             'harga_jual.min' => 'Harga jual minimal Rp 0.',
@@ -156,11 +180,16 @@ class MenuController extends Controller
             $gambarPath = 'images/menu/uploads/'.$fileName;
         }
 
-        DB::transaction(function () use ($menu, $validated, $gambarPath) {
+        $kategori = trim((string) ($validated['kategori'] ?? '')) ?: ($menu->kategori ?: 'Kopi');
+        $isAktif = $request->has('is_aktif') ? $request->boolean('is_aktif') : ($menu->is_aktif ?? true);
+
+        DB::transaction(function () use ($menu, $validated, $gambarPath, $kategori, $isAktif) {
             $menu->update([
                 'nama_menu' => $validated['nama_menu'],
+                'kategori' => $kategori,
                 'harga_jual' => $validated['harga_jual'],
                 'gambar' => $gambarPath,
+                'is_aktif' => $isAktif,
             ]);
 
             // Hapus komposisi lama, masukkan komposisi baru

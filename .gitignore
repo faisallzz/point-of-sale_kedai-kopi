@@ -27,3 +27,22 @@ Homestead.yaml
 Thumbs.db
 public/images/menu/uploads/*
 !public/images/menu/uploads/.gitkeep
+
+# Laporan, Template, & Panduan (disimpan lokal, tidak di-upload ke GitHub)
+/LKP_*.md
+/LKP_*.doc
+/LKP_*.docx
+/LKP_*.pdf
+/Laporan_*.md
+/Laporan_*.doc
+/Laporan_*.docx
+/Laporan_*.pdf
+/*template*
+/*panduan*
+/*.doc
+/*.docx
+/*.pdf
+/dokumen_kebutuhan.md
+/AGENTS.md
+/CLAUDE.md
+/.agents/

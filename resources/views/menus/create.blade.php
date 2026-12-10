@@ -75,6 +75,37 @@
                     </div>
                 </div>
 
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+                    <div>
+                        <label for="kategori" class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">
+                            Kategori Menu
+                        </label>
+                        <select
+                            name="kategori"
+                            id="kategori"
+                            class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-amber-500 transition"
+                        >
+                            @foreach($kategoris as $kat)
+                                <option value="{{ $kat }}" {{ old('kategori', 'Kopi') === $kat ? 'selected' : '' }}>{{ $kat }}</option>
+                            @endforeach
+                        </select>
+                    </div>
+
+                    <div class="pt-4">
+                        <input type="hidden" name="is_aktif" value="0">
+                        <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                            <input
+                                type="checkbox"
+                                name="is_aktif"
+                                value="1"
+                                {{ old('is_aktif', '1') ? 'checked' : '' }}
+                                class="w-4 h-4 rounded border-stone-300 text-amber-600 focus:ring-amber-500"
+                            >
+                            <span class="text-xs font-bold text-stone-700">Menu Aktif (Tampil di Layar POS Kasir)</span>
+                        </label>
+                    </div>
+                </div>
+
                 <!-- Input Foto Produk -->
                 <div>
                     <label for="gambar" class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">
